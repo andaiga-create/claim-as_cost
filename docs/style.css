@@ -10,6 +10,7 @@ body{font-family:'Pretendard Variable',Pretendard,'Malgun Gothic',sans-serif;bac
 #slicers{display:flex;flex-direction:column;gap:14px}
 .side{overflow:visible}
 .grp.dd{position:relative;margin-top:14px}
+.grp.dd+.grp.dd{margin-top:8px}
 .foot{margin-top:auto}
 .grp .gh{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:700;color:var(--mute);letter-spacing:.04em;margin-bottom:7px;text-transform:uppercase}
 .grp .gh a{cursor:pointer;opacity:0;font-size:11px;padding:0 4px}
@@ -52,7 +53,7 @@ header p{color:var(--mute);margin-top:3px;font-size:13px}
 .ddbtn.on{border-color:var(--c1);color:var(--c1)}
 .ddbtn i{font-style:normal;color:var(--mute)}
 .ddpanel{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 6px);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 32px rgba(20,26,38,.18);padding:10px}
-.ddpanel input[type=text],.ddpanel #ddSearch{width:100%;font:inherit;font-size:13px;border:1px solid var(--chipline);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 10px;margin-bottom:8px;outline:none}
+.ddpanel input[type=text],.ddpanel .ddsearch{width:100%;font:inherit;font-size:13px;border:1px solid var(--chipline);background:var(--chip);color:var(--ink);border-radius:8px;padding:6px 10px;margin-bottom:8px;outline:none}
 .ddlist{max-height:min(300px,45vh);overflow-y:auto;display:flex;flex-direction:column}
 .ddlist label{display:flex;align-items:center;gap:8px;padding:5px 6px;border-radius:6px;cursor:pointer;font-size:13px}
 .ddlist label:hover{background:var(--chip)}
